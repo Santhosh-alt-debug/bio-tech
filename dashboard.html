@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard – Stackly BioTechnology</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="ch-body">
+<div class="chbg"></div>
+<div class="chnav">
+  <a href="index.html" class="nav-brand" id="chlogo">
+    <svg viewBox="0 0 48 48" fill="none" width="32" height="32"><circle cx="24" cy="24" r="22" stroke="#00e5c0" stroke-width="2"/><path d="M14 24 Q24 10 34 24 Q24 38 14 24Z" fill="#00e5c0" opacity="0.9"/><circle cx="24" cy="24" r="5" fill="#fff"/></svg>
+    <span>Stackly</span>
+  </a>
+  <button class="loutbtn" id="chlo"><i class="fas fa-sign-out-alt"></i>Logout</button>
+</div>
+<div class="chbody">
+  <div class="chhd"><h1>Welcome to Your Portal</h1><p>Please select your dashboard to continue</p></div>
+  <div class="chcards">
+    <a href="dashboard-researcher.html" class="chcard">
+      <div class="chico"><i class="fas fa-microscope"></i></div>
+      <h2>Researcher</h2>
+      <p>Access research pipelines, genomics data, publication tools, collaboration spaces, and analytical dashboards.</p>
+      <div class="chfeats"><span><i class="fas fa-check"></i>Genomics Data</span><span><i class="fas fa-check"></i>Research Projects</span><span><i class="fas fa-check"></i>Publications</span><span><i class="fas fa-check"></i>Analytics</span></div>
+      <div class="chbtn">Enter Researcher Dashboard <i class="fas fa-arrow-right"></i></div>
+    </a>
+    <a href="dashboard-patient.html" class="chcard pcard">
+      <div class="chico pico"><i class="fas fa-user-injured"></i></div>
+      <h2>Patient</h2>
+      <p>View your genomic reports, appointment schedules, treatment progress, prescriptions, and health records.</p>
+      <div class="chfeats"><span><i class="fas fa-check"></i>Genomic Reports</span><span><i class="fas fa-check"></i>Appointments</span><span><i class="fas fa-check"></i>Health Records</span><span><i class="fas fa-check"></i>Prescriptions</span></div>
+      <div class="chbtn">Enter Patient Dashboard <i class="fas fa-arrow-right"></i></div>
+    </a>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

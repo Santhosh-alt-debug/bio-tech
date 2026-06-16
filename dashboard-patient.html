@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patient Dashboard – Stackly BioTechnology</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="db-body">
+
+<div id="splash" class="splash" style="display:none">
+  <div class="splash-inner">
+    <div class="splash-logo-wrap"><div class="splash-logo"><span class="logo-s">S</span></div></div>
+    <p class="splash-txt">Initializing Stackly<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+    <div class="splash-track"><div id="splash-bar" class="splash-bar"></div></div>
+  </div>
+</div>
+
+<header class="dbhdr">
+  <a href="index.html" class="nav-brand" id="auth-logo">
+    <div class="brand-logo">
+      <div class="logo-icon"><span class="li-s">S</span></div>
+      <div class="brand-text"><span class="bt-main">STACKLY</span></div>
+    </div>
+  </a>
+  <nav class="dbtabs" id="ptabs">
+    <a href="#" class="dbt active"><i class="fas fa-th-large"></i><span>My Health</span></a>
+    <a href="#" class="dbt"><i class="fas fa-dna"></i><span>Genomic Report</span></a>
+    <a href="#" class="dbt"><i class="fas fa-calendar-alt"></i><span>Appointments</span></a>
+    <a href="#" class="dbt"><i class="fas fa-prescription-bottle-alt"></i><span>Prescriptions</span></a>
+    <a href="#" class="dbt"><i class="fas fa-file-medical"></i><span>Health Records</span></a>
+    <a href="#" class="dbt"><i class="fas fa-video"></i><span>Telemedicine</span></a>
+    <a href="#" class="dbt"><i class="fas fa-comment-medical"></i><span>Messages</span></a>
+    <a href="#" class="dbt"><i class="fas fa-cog"></i><span>Settings</span></a>
+  </nav>
+  <div class="dbright">
+    <div class="dbrole ptbadge"><i class="fas fa-user-injured"></i>Patient</div>
+    <button class="dbib"><i class="fas fa-bell"></i><span class="dbdg">2</span></button>
+    <button class="dbib"><i class="fas fa-comment-medical"></i><span class="dbdg">1</span></button>
+    <div class="dbav ptav">KR</div>
+    <button class="loutbtn" id="plo"><i class="fas fa-sign-out-alt"></i>Logout</button>
+  </div>
+</header>
+
+<div class="dbcont">
+  <!-- Greeting -->
+  <div class="greet">
+    <div class="greet-t">
+      <h3>Good Morning, Karthik! &#128075;</h3>
+      <p>Your next appointment is on <b>March 18, 2026</b> with <b>Dr. Priya Suresh</b>. Your latest genomic report is ready for review.</p>
+      <a href="404.html" class="btn-pr sm">View Genomic Report</a>
+    </div>
+    <div class="greet-i"><i class="fas fa-heartbeat"></i></div>
+  </div>
+
+  <!-- KPIs -->
+  <div class="kgrid">
+    <div class="kcard" style="--kc:#00c853"><div class="ki"><i class="fas fa-heart"></i></div><div class="kinfo"><span class="kv">Good</span><span class="kl">Overall Health</span></div><div class="kt up"><i class="fas fa-arrow-up"></i>Improving</div></div>
+    <div class="kcard" style="--kc:#3b82f6"><div class="ki"><i class="fas fa-calendar-check"></i></div><div class="kinfo"><span class="kv">2</span><span class="kl">Upcoming Appointments</span></div><div class="kt"><i class="fas fa-clock"></i>Next in 2 days</div></div>
+    <div class="kcard" style="--kc:#f59e0b"><div class="ki"><i class="fas fa-pills"></i></div><div class="kinfo"><span class="kv">3</span><span class="kl">Active Prescriptions</span></div><div class="kt"><i class="fas fa-info-circle"></i>1 due today</div></div>
+    <div class="kcard" style="--kc:#00bfa5"><div class="ki"><i class="fas fa-dna"></i></div><div class="kinfo"><span class="kv">Ready</span><span class="kl">Genomic Report</span></div><div class="kt up"><i class="fas fa-check-circle"></i>New Report</div></div>
+  </div>
+
+  <div class="dbtwo">
+    <!-- Appointments -->
+    <div class="dbcard">
+      <div class="dch"><h3>Upcoming Appointments</h3><a href="404.html">View All</a></div>
+      <div class="aplist">
+        <div class="apitem"><div class="apdt"><span class="apd">18</span><span class="apm">Mar</span></div><div class="apinfo"><b>Oncology Review</b><span>Dr. Priya Suresh | 10:30 AM</span><span class="apmode vid"><i class="fas fa-video"></i>Video Consult</span></div><a href="404.html" class="btn-ol sm">Join</a></div>
+        <div class="apitem"><div class="apdt"><span class="apd">25</span><span class="apm">Mar</span></div><div class="apinfo"><b>Genomics Counselling</b><span>Dr. Meera Anand | 2:00 PM</span><span class="apmode inp"><i class="fas fa-hospital"></i>In Person</span></div><a href="404.html" class="btn-ol sm">Details</a></div>
+      </div>
+    </div>
+    <!-- Prescriptions -->
+    <div class="dbcard">
+      <div class="dch"><h3>Active Prescriptions</h3><a href="404.html">View All</a></div>
+      <div class="rxlist">
+        <div class="rxi"><div class="rxic"><i class="fas fa-capsules"></i></div><div class="rxinf"><b>Tamoxifen 20mg</b><span>Once daily – Morning</span><span class="rxrf">Refill in 14 days</span></div><span class="rxbdg">Active</span></div>
+        <div class="rxi"><div class="rxic"><i class="fas fa-tablets"></i></div><div class="rxinf"><b>Metformin 500mg</b><span>Twice daily – With meals</span><span class="rxrf">Refill in 7 days</span></div><span class="rxbdg">Active</span></div>
+        <div class="rxi"><div class="rxic"><i class="fas fa-syringe"></i></div><div class="rxinf"><b>Vitamin D3 60,000 IU</b><span>Weekly – Sunday</span><span class="rxrf">Refill in 21 days</span></div><span class="rxbdg">Active</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Genomic Report -->
+  <div class="dbcard">
+    <div class="dch"><h3>Genomic Report Summary</h3><a href="404.html">View Full Report</a></div>
+    <div class="grlist">
+      <div class="gri low"><i class="fas fa-shield-alt"></i><div><b>Cardiovascular Risk</b><span>Low Risk – No significant variants detected</span></div><span class="grbdg low">Low</span></div>
+      <div class="gri moderate"><i class="fas fa-exclamation-triangle"></i><div><b>BRCA1/2 Status</b><span>Heterozygous variant detected – Counselling recommended</span></div><span class="grbdg moderate">Moderate</span></div>
+      <div class="gri low"><i class="fas fa-pills"></i><div><b>Pharmacogenomics</b><span>CYP2D6 normal metaboliser – Standard dosing recommended</span></div><span class="grbdg low">Normal</span></div>
+      <div class="gri low"><i class="fas fa-brain"></i><div><b>Neurological Markers</b><span>No pathogenic variants detected in screened panel</span></div><span class="grbdg low">Clear</span></div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
